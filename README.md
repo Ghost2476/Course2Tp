@@ -28,3 +28,12 @@ Android app (Java) where teachers share courses, practical work (TP) and correct
 
 ## Author
 Rayen Turki - mobile development mini-project, 2026.
+## AI coach workflow (n8n)
+
+![n8n workflow](docs/n8n-workflow.png)
+
+The app sends the exercise to an n8n webhook. n8n calls a local Ollama model and returns the result to the app.
+
+## Screenshots
+
+![Student workspace](docs/app-workspace.png)
