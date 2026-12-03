@@ -34,6 +34,3 @@ Rayen Turki - mobile development mini-project, 2026.
 
 The app sends the exercise to an n8n webhook. n8n calls a local Ollama model and returns the result to the app.
 
-## Screenshots
-
-![Student workspace](docs/app-workspace.png)
